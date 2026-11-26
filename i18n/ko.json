@@ -236,6 +236,7 @@
  "portal.prod.screeneagle.audience": "Windows · 데스크톱",
  "portal.prod.screeneagle.desc": "윈도우 화면에 움직임이 생기면 알려 주는 프로그램입니다. 디스코드·텔레그램·슬랙, 그리고 카카오톡 알림톡으로 알림을 보냅니다.",
  "portal.prod.screeneagle.name": "ScreenEagle",
+ "portal.prod.screeneagle.status": "서비스 중",
  "portal.prod.screeneagle.tagline": "화면 움직임 감지 알림 유틸리티",
  "portal.skip": "제품 목록 바로가기",
  "portal.sub": "쓰는 사람이 편한 것을 만듭니다.<br> 아래에서 이용하실 앱이나 서비스를 골라 주세요.",

@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "A program that alerts you when something moves on a Windows screen. Sends alerts through Discord, Telegram, Slack and KakaoTalk.",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "Screen motion detection alerts",
+ "portal.prod.screeneagle.status": "Available now",
  "portal.skip": "Skip to the product list",
  "portal.sub": "We make things that are easy for the people who use them.<br>Choose an app or service below.",
  "priv.desc": "88Phone privacy policy. 88Phone collects no personal data and has no server.",

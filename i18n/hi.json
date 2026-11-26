@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "एक प्रोग्राम जो Windows स्क्रीन पर कुछ हिलने पर आपको सूचित करता है। Discord, Telegram, Slack और KakaoTalk के ज़रिए अलर्ट भेजता है।",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "स्क्रीन पर हलचल पहचानकर अलर्ट",
+ "portal.prod.screeneagle.status": "अब उपलब्ध",
  "portal.skip": "सीधे उत्पाद सूची पर जाएँ",
  "portal.sub": "हम ऐसी चीज़ें बनाते हैं जो इस्तेमाल करने वालों के लिए आसान हों।<br>नीचे से कोई ऐप या सेवा चुनिए।",
  "priv.note": "यह गोपनीयता नीति संदर्भ के लिए अंग्रेज़ी में दिखाई गई है; कोरियाई मूल पाठ ही आधिकारिक है।",
