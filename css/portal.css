@@ -274,6 +274,49 @@ a { color: inherit; }
 }
 .contact-mail:hover, .contact-mail:focus-visible { background: var(--indigo); color: #fff; }
 
+/* ============ 레몬 소개 (lemon/) ============
+   레몬 앱의 얼굴색: 남색 #1B2440, 레몬색 #FFD84A */
+.lp { --lemon: #FFD84A; --lemon-navy: #1B2440; }
+.lp-hero {
+  text-align: center; padding: 28px 0 56px;
+  background: radial-gradient(ellipse at 50% -10%, #FFF4C4 0%, rgba(255,244,196,0) 62%), var(--bg);
+}
+.lp-back {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px;
+  float: left; font-size: .92rem; color: var(--ink-2); text-decoration: none;
+}
+.lp-back:hover { color: var(--ink); }
+.lp-mark { clear: both; width: 96px; height: 96px; margin: 18px auto 22px; border-radius: 22px; }
+.lp-hero h1 { margin: 0 0 6px; font-size: 2.4rem; font-weight: 700; color: var(--lemon-navy); }
+.lp-tagline { margin: 0 0 16px; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+.lp-sub { margin: 0 auto 26px; max-width: 34rem; color: var(--ink-2); }
+.lp-cta {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 50px; padding: 12px 28px; border-radius: 999px;
+  background: var(--lemon-navy); color: #fff; font-weight: 700; text-decoration: none;
+}
+.lp-cta:hover, .lp-cta:focus-visible { background: #2B3863; }
+.lp-main { padding: 8px 0 24px; }
+.lp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.lp-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  border-top: 4px solid var(--lemon); padding: 22px 24px 18px;
+}
+.lp-card h2 { margin: 0 0 10px; font-size: 1.12rem; font-weight: 700; color: var(--lemon-navy); }
+.lp-card ul { margin: 0; padding-left: 1.1em; color: var(--ink-2); }
+.lp-card li { margin: 0 0 8px; }
+.lp-custom {
+  margin: 34px 0 10px; padding: 28px 26px; text-align: center;
+  background: var(--lemon-navy); color: #fff; border-radius: var(--radius-lg);
+}
+.lp-custom h2 { margin: 0 0 10px; font-size: 1.3rem; color: var(--lemon); }
+.lp-custom p { margin: 0 auto; max-width: 36rem; color: #E4E7F2; }
+@media (max-width: 720px) {
+  .lp-grid { grid-template-columns: 1fr; }
+  .lp-hero h1 { font-size: 2rem; }
+  .lp-sub br, .lp-custom p br { display: none; }
+}
+
 /* ============ 404 ============ */
 .notfound { text-align: center; padding: 96px 0 72px; }
 .notfound .code {
