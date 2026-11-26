@@ -53,10 +53,7 @@ window.PRODUCTS = [
     url: 'screeneagle/',
     logo: 'image/product-screeneagle.png',
     accent: '#E5A50A',
-    /* 현재 판매·지원 상태를 몰라 배지를 비워 두었습니다.
-       판매 중이면  { label: '서비스 중',   tone: 'live' }
-       종료했다면   { label: '지원 종료',   tone: 'archived' }  로 바꾸세요. */
-    status: null
+    status: { label: '서비스 중', tone: 'live' }
   }
 
 ];

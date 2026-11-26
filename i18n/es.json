@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "Un programa que le avisa cuando algo se mueve en una pantalla de Windows. Envía las alertas por Discord, Telegram, Slack y KakaoTalk.",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "Alertas por detección de movimiento en pantalla",
+ "portal.prod.screeneagle.status": "Ya disponible",
  "portal.skip": "Ir a la lista de productos",
  "portal.sub": "Hacemos cosas fáciles para quienes las usan.<br>Elija abajo una aplicación o un servicio.",
  "priv.note": "Esta política de privacidad se muestra en inglés solo como referencia. El original en coreano es el texto que prevalece.",

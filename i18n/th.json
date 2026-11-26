@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "โปรแกรมที่แจ้งเตือนเมื่อมีความเคลื่อนไหวบนหน้าจอ Windows ส่งการแจ้งเตือนผ่าน Discord, Telegram, Slack และ KakaoTalk",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "ยูทิลิตีแจ้งเตือนความเคลื่อนไหวบนหน้าจอ",
+ "portal.prod.screeneagle.status": "เปิดให้ใช้แล้ว",
  "portal.skip": "ข้ามไปยังรายการผลิตภัณฑ์",
  "portal.sub": "เราสร้างสิ่งที่คนใช้แล้วสะดวก<br> เลือกแอปหรือบริการที่ต้องการจากด้านล่าง",
  "priv.note": "นโยบายความเป็นส่วนตัวด้านล่างแสดงเป็นภาษาอังกฤษเพื่อใช้อ้างอิง โดยฉบับภาษาเกาหลีเป็นฉบับที่มีผลบังคับใช้",

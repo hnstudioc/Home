@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "Программа, которая сообщает, когда на экране Windows что-то меняется. Отправляет уведомления через Discord, Telegram, Slack и KakaoTalk.",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "Уведомления об изменениях на экране",
+ "portal.prod.screeneagle.status": "Уже доступно",
  "portal.skip": "Перейти к списку продуктов",
  "portal.sub": "Мы делаем то, чем удобно пользоваться.<br>Выберите приложение или сервис ниже.",
  "priv.note": "Ниже политика конфиденциальности приведена на английском языке для справки. Юридическую силу имеет корейский оригинал.",

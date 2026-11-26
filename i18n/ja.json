@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "Windows の画面に動きがあると知らせてくれるプログラムです。Discord・Telegram・Slack、そして KakaoTalk の通知で知らせます。",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "画面の動きを検知して通知するユーティリティ",
+ "portal.prod.screeneagle.status": "公開中",
  "portal.skip": "製品一覧へ移動",
  "portal.sub": "使う人が楽になるものを作ります。<br> 下からご利用になるアプリやサービスをお選びください。",
  "priv.note": "以下のプライバシーポリシーは参考のため英語で表示しています。正式な文書は韓国語の原文です。",

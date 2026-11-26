@@ -237,6 +237,7 @@
  "portal.prod.screeneagle.desc": "Windows 屏幕上有变动时提醒您的程序。通过 Discord、Telegram、Slack 和 KakaoTalk 发送提醒。",
  "portal.prod.screeneagle.name": "ScreenEagle",
  "portal.prod.screeneagle.tagline": "屏幕动态检测提醒工具",
+ "portal.prod.screeneagle.status": "已上线",
  "portal.skip": "跳到产品列表",
  "portal.sub": "我们做的，是用的人觉得顺手的东西。<br>请在下面选择您要用的应用或服务。",
  "priv.note": "以下隐私政策为英文版，仅供参考；以韩文原文为准。",
