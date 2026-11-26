@@ -27,19 +27,6 @@ window.PRODUCTS = [
     status: { label: '서비스 중', tone: 'live' }
   },
 
-  {
-    id: 'alphawiz',
-    name: 'AlphaWiz',
-    tagline: 'AI 기반 주식 분석 서비스',
-    description:
-      '코스피·코스닥과 미국 증시를 대상으로 기술적 분석과 펀더멘탈 분석을 ' +
-      'AI가 정리해 주는 웹 서비스입니다.',
-    audience: '개인투자자 · 웹',
-    url: 'alphawiz/',
-    logo: 'alphawiz/image/logo.svg',
-    accent: '#6B5BFF',
-    status: { label: '서비스 준비 중', tone: 'pending' }
-  },
 
   {
     id: 'screeneagle',
