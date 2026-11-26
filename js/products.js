@@ -29,6 +29,20 @@ window.PRODUCTS = [
 
 
   {
+    id: 'lemon',
+    name: '레몬',
+    tagline: '병의원을 위한 근태·휴가 관리 시스템',
+    description:
+      '휴대폰으로 출퇴근을 찍고 휴가를 신청하면, 승인과 근태 현황이 한 화면에 모입니다. ' +
+      '카카오 알림톡과 AI 도우미를 갖췄고, 병원에 맞춘 커스터마이징도 됩니다.',
+    audience: '병의원 · 웹',
+    url: 'lemon/',
+    logo: 'lemon/image/icon.svg',
+    accent: '#1B2440',
+    status: { label: '서비스 중', tone: 'live' }
+  },
+
+  {
     id: 'screeneagle',
     name: 'ScreenEagle',
     tagline: '화면 움직임 감지 알림 유틸리티',
