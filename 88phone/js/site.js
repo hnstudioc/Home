@@ -123,6 +123,9 @@
      유료 결제가 있으므로 바닥글에 표기해야 한다.
      아직 값을 받지 못했으면 지어내지 않고 "준비 중"으로 둔다. */
   var biz = cfg.BUSINESS || {};
+  /* 개인정보처리방침 쪽에는 주소를 싣지 않는다 (사용자 지시 2026-12-15).
+     다른 88폰 쪽의 바닥글 사업자 정보에는 그대로 둔다. */
+  var isPrivacyPage = !!document.querySelector('[data-privacy-contact]');
   var bizRows = [
     [t('s.biz.name', '상호'), biz.name],
     [t('s.biz.ceo', '대표자'), biz.ceo],
@@ -131,7 +134,7 @@
       biz.mailOrder && biz.mailOrderBy
         ? biz.mailOrder + ' (' + biz.mailOrderBy + ')'
         : biz.mailOrder],
-    [t('s.biz.address', '주소'), biz.address],
+    [t('s.biz.address', '주소'), isPrivacyPage ? '' : biz.address],
     [t('s.biz.phone', '전화'), biz.phone]
   ].filter(function (r) { return r[1]; });
 
@@ -158,7 +161,6 @@
   document.querySelectorAll('[data-privacy-contact]').forEach(function (el) {
     var lines = [];
     if (biz.name) lines.push(esc(biz.name) + (biz.ceo ? ' / ' + esc(t('s.biz.ceo', '대표자')) + ' ' + esc(biz.ceo) : ''));
-    if (biz.address) lines.push(esc(biz.address));
     if (cfg.SUPPORT_EMAIL) lines.push(esc(t('s.biz.email', '이메일')) + ': ' + esc(cfg.SUPPORT_EMAIL));
     el.innerHTML = lines.length
       ? '<p>' + lines.join('<br>') + '</p>'

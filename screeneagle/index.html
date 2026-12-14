@@ -326,7 +326,8 @@
 
         .versions-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: minmax(0, 520px);
+            justify-content: center;
             gap: 2.5rem;
             max-width: 1000px;
             margin: 0 auto;
@@ -1035,8 +1036,8 @@
     <!-- Versions Section -->
     <section class="versions" id="versions">
         <div class="container">
-            <h2 class="section-title" data-i18n="versions.title">Choose Your Version</h2>
-            <p class="section-subtitle" data-i18n="versions.subtitle">Two versions to match your notification preferences</p>
+            <h2 class="section-title" data-i18n="versions.title">Get ScreenEagle</h2>
+            <p class="section-subtitle" data-i18n="versions.subtitle">Push alerts via Discord, Telegram, and Slack</p>
             <div class="versions-grid">
                 <!-- Global Version -->
                 <div class="version-card global">
@@ -1073,35 +1074,6 @@
                     </ul>
                     <a href="https://hnstudio6.gumroad.com/l/ScreenEagle" target="_blank" class="btn btn-primary" style="width: 100%; justify-content: center;">
                         <span data-i18n="versions.global.button">Get Global Version</span>
-                    </a>
-                </div>
-                <!-- Kakao Version -->
-                <div class="version-card kakao">
-                    <span class="version-badge" data-i18n="versions.kakao.badge">Korea</span>
-                    <h3 data-i18n="versions.kakao.title">Kakao Version</h3>
-                    <p class="version-desc" data-i18n="versions.kakao.desc">KakaoTalk Alimtalk notifications for Korean users</p>
-                    <div class="version-platforms">
-                        <span class="platform-tag kakao">
-                            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-5.52 0-10 3.59-10 8 0 2.83 1.88 5.32 4.72 6.72-.16.57-.54 2.07-.62 2.39-.1.41.15.4.32.29.13-.08 2.04-1.38 2.87-1.94.88.13 1.79.2 2.71.2 5.52 0 10-3.59 10-8s-4.48-8-10-8z"/></svg>
-                            KakaoTalk
-                        </span>
-                    </div>
-                    <ul class="version-features">
-                        <li>
-                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            <span data-i18n="versions.kakao.feature1">Alimtalk instant notifications</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            <span data-i18n="versions.kakao.feature2">No app installation required</span>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                            <span data-i18n="versions.kakao.feature3">Optimized for Korean users</span>
-                        </li>
-                    </ul>
-                    <a href="#" class="btn btn-kakao" style="width: 100%; justify-content: center;">
-                        <span data-i18n="versions.kakao.button">Get Kakao Version</span>
                     </a>
                 </div>
             </div>
@@ -1240,15 +1212,6 @@
                             <p data-i18n="alerts.push.slackDesc">Receive alerts in your Slack channel (file path only)</p>
                         </div>
                     </div>
-                    <div class="alert-item">
-                        <div class="alert-icon" style="background: var(--kakao);">
-                            <svg viewBox="0 0 24 24" style="fill: #3C1E1E;"><path d="M12 3c-5.52 0-10 3.59-10 8 0 2.83 1.88 5.32 4.72 6.72-.16.57-.54 2.07-.62 2.39-.1.41.15.4.32.29.13-.08 2.04-1.38 2.87-1.94.88.13 1.79.2 2.71.2 5.52 0 10-3.59 10-8s-4.48-8-10-8z"/></svg>
-                        </div>
-                        <div class="alert-info">
-                            <h4>KakaoTalk</h4>
-                            <p data-i18n="alerts.push.kakaoDesc">Receive Alimtalk notifications (Kakao version only)</p>
-                        </div>
-                    </div>
                 </div>
             </div>
             <p style="text-align: center; margin-top: 2rem; color: var(--text-body);" data-i18n="alerts.note">You can enable one or multiple alert methods simultaneously.</p>
@@ -1262,7 +1225,7 @@
                 <div class="screenshot-info">
                     <h2 data-i18n="screenshot.title">Screenshot Capture</h2>
                     <p data-i18n="screenshot.description">Capture a screenshot when motion is detected and send it with your Push alert. See exactly what triggered the alert, even when you're away from your PC.</p>
-                    <p data-i18n="screenshot.mobile">Receive alerts on your smartphone or tablet through Discord, Telegram, Slack, or KakaoTalk apps.</p>
+                    <p data-i18n="screenshot.mobile">Receive alerts on your smartphone or tablet through Discord, Telegram, or Slack apps.</p>
                     <div class="screenshot-note">
                         <strong>Note:</strong>
                         <p data-i18n="screenshot.note">Discord and Telegram can receive captured images directly. Slack receives the file path where the screenshot is saved instead.</p>
@@ -1327,12 +1290,6 @@
                     </svg>
                     <span data-i18n="cta.globalButton">Global Version</span>
                 </a>
-                <a href="#" class="btn btn-kakao">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 3c-5.52 0-10 3.59-10 8 0 2.83 1.88 5.32 4.72 6.72-.16.57-.54 2.07-.62 2.39-.1.41.15.4.32.29.13-.08 2.04-1.38 2.87-1.94.88.13 1.79.2 2.71.2 5.52 0 10-3.59 10-8s-4.48-8-10-8z"/>
-                    </svg>
-                    <span data-i18n="cta.kakaoButton">Kakao Version</span>
-                </a>
             </div>
         </div>
     </section>
@@ -1369,8 +1326,8 @@
                 'hero.description': 'ScreenEagle monitors your screen and alerts you when motion is detected. Perfect for gamers, stream monitors, and automation tasks.',
                 'hero.getStarted': 'Get Started',
                 'hero.learnMore': 'Learn More',
-                'versions.title': 'Choose Your Version',
-                'versions.subtitle': 'Two versions to match your notification preferences',
+                'versions.title': 'Get ScreenEagle',
+                'versions.subtitle': 'Push alerts via Discord, Telegram, and Slack',
                 'versions.global.badge': 'Global',
                 'versions.global.title': 'Global Version',
                 'versions.global.desc': 'Push notifications via Discord, Telegram, and Slack for worldwide users',
@@ -1378,13 +1335,6 @@
                 'versions.global.feature2': 'Multiple platform support',
                 'versions.global.feature3': 'Available on Gumroad',
                 'versions.global.button': 'Get Global Version',
-                'versions.kakao.badge': 'Korea',
-                'versions.kakao.title': 'Kakao Version',
-                'versions.kakao.desc': 'KakaoTalk Alimtalk notifications for Korean users',
-                'versions.kakao.feature1': 'Alimtalk instant notifications',
-                'versions.kakao.feature2': 'No app installation required',
-                'versions.kakao.feature3': 'Optimized for Korean users',
-                'versions.kakao.button': 'Get Kakao Version',
                 'modes.title': '3 Detection Modes',
                 'modes.subtitle': 'ScreenEagle offers 3 detection modes to fit your needs',
                 'modes.example': 'Example:',
@@ -1414,11 +1364,10 @@
                 'alerts.push.discordDesc': 'Receive alerts on your Discord server with screenshots',
                 'alerts.push.telegramDesc': 'Receive alerts via Telegram bot with screenshots',
                 'alerts.push.slackDesc': 'Receive alerts in your Slack channel (file path only)',
-                'alerts.push.kakaoDesc': 'Receive Alimtalk notifications (Kakao version only)',
                 'alerts.note': 'You can enable one or multiple alert methods simultaneously.',
                 'screenshot.title': 'Screenshot Capture',
                 'screenshot.description': 'Capture a screenshot when motion is detected and send it with your Push alert. See exactly what triggered the alert, even when you\'re away from your PC.',
-                'screenshot.mobile': 'Receive alerts on your smartphone or tablet through Discord, Telegram, Slack, or KakaoTalk apps.',
+                'screenshot.mobile': 'Receive alerts on your smartphone or tablet through Discord, Telegram, or Slack apps.',
                 'screenshot.note': 'Discord and Telegram can receive captured images directly. Slack receives the file path where the screenshot is saved instead.',
                 'screenshot.phone': 'Mobile',
                 'screenshot.tablet': 'Tablet',
@@ -1428,7 +1377,6 @@
                 'cta.title': 'Get ScreenEagle Now',
                 'cta.subtitle': 'Lightweight and fast screen motion detection utility',
                 'cta.globalButton': 'Global Version',
-                'cta.kakaoButton': 'Kakao Version'
             },
             ko: {
                 'nav.home': '홈',
@@ -1440,8 +1388,8 @@
                 'hero.description': 'ScreenEagle은 화면을 모니터링하고 움직임이 감지되면 알려줍니다. 게이머, 스트림 모니터링, 자동화 작업에 최적화되어 있습니다.',
                 'hero.getStarted': '시작하기',
                 'hero.learnMore': '자세히 보기',
-                'versions.title': '버전 선택',
-                'versions.subtitle': '알림 방식에 따라 두 가지 버전을 제공합니다',
+                'versions.title': 'ScreenEagle 받기',
+                'versions.subtitle': 'Discord, Telegram, Slack으로 푸시 알림을 보냅니다',
                 'versions.global.badge': '글로벌',
                 'versions.global.title': '글로벌 버전',
                 'versions.global.desc': 'Discord, Telegram, Slack을 통한 푸시 알림',
@@ -1449,13 +1397,6 @@
                 'versions.global.feature2': '다중 플랫폼 지원',
                 'versions.global.feature3': 'Gumroad에서 구매 가능',
                 'versions.global.button': '글로벌 버전 받기',
-                'versions.kakao.badge': '한국',
-                'versions.kakao.title': '카카오 버전',
-                'versions.kakao.desc': '카카오톡 알림톡으로 즉시 알림',
-                'versions.kakao.feature1': '알림톡 즉시 알림',
-                'versions.kakao.feature2': '별도 앱 설치 불필요',
-                'versions.kakao.feature3': '한국 사용자에 최적화',
-                'versions.kakao.button': '카카오 버전 받기',
                 'modes.title': '3가지 감지 모드',
                 'modes.subtitle': '상황에 맞는 최적의 모드를 선택하세요',
                 'modes.example': '예시:',
@@ -1485,11 +1426,10 @@
                 'alerts.push.discordDesc': '스크린샷과 함께 Discord 서버로 알림 수신',
                 'alerts.push.telegramDesc': '스크린샷과 함께 Telegram 봇으로 알림 수신',
                 'alerts.push.slackDesc': 'Slack 채널로 알림 수신 (파일 경로만)',
-                'alerts.push.kakaoDesc': '알림톡 수신 (카카오 버전 전용)',
                 'alerts.note': '여러 알림 방법을 동시에 사용할 수 있습니다.',
                 'screenshot.title': '스크린샷 캡처',
                 'screenshot.description': '움직임이 감지되면 스크린샷을 캡처하여 푸시 알림과 함께 전송합니다. PC에서 떨어져 있어도 무엇이 알림을 발생시켰는지 정확히 확인할 수 있습니다.',
-                'screenshot.mobile': 'Discord, Telegram, Slack 또는 카카오톡 앱을 통해 스마트폰이나 태블릿에서 알림을 받으세요.',
+                'screenshot.mobile': 'Discord, Telegram 또는 Slack 앱을 통해 스마트폰이나 태블릿에서 알림을 받으세요.',
                 'screenshot.note': 'Discord와 Telegram은 캡처된 이미지를 직접 수신할 수 있습니다. Slack은 스크린샷이 저장된 파일 경로를 대신 수신합니다.',
                 'screenshot.phone': '모바일',
                 'screenshot.tablet': '태블릿',
@@ -1499,7 +1439,6 @@
                 'cta.title': '지금 ScreenEagle을 시작하세요',
                 'cta.subtitle': '가볍고 빠른 화면 움직임 감지 유틸리티',
                 'cta.globalButton': '글로벌 버전',
-                'cta.kakaoButton': '카카오 버전'
             },
             ja: {
                 'nav.home': 'ホーム',
@@ -1511,8 +1450,8 @@
                 'hero.description': 'ScreenEagleは画面を監視し、動きが検出されると通知します。ゲーマー、ストリーム監視、自動化タスクに最適です。',
                 'hero.getStarted': '始める',
                 'hero.learnMore': '詳細を見る',
-                'versions.title': 'バージョンを選択',
-                'versions.subtitle': '通知方法に合わせて2つのバージョンをご用意',
+                'versions.title': 'ScreenEagleを入手',
+                'versions.subtitle': 'Discord・Telegram・Slackでプッシュ通知',
                 'versions.global.badge': 'グローバル',
                 'versions.global.title': 'グローバル版',
                 'versions.global.desc': 'Discord、Telegram、Slackでプッシュ通知',
@@ -1520,13 +1459,6 @@
                 'versions.global.feature2': 'マルチプラットフォーム対応',
                 'versions.global.feature3': 'Gumroadで購入可能',
                 'versions.global.button': 'グローバル版を入手',
-                'versions.kakao.badge': '韓国',
-                'versions.kakao.title': 'Kakao版',
-                'versions.kakao.desc': 'KakaoTalkアリムトークで即時通知',
-                'versions.kakao.feature1': 'アリムトーク即時通知',
-                'versions.kakao.feature2': 'アプリのインストール不要',
-                'versions.kakao.feature3': '韓国ユーザー向けに最適化',
-                'versions.kakao.button': 'Kakao版を入手',
                 'modes.title': '3つの検出モード',
                 'modes.subtitle': 'ニーズに合わせて3つの検出モードから選択',
                 'modes.example': '例:',
@@ -1556,11 +1488,10 @@
                 'alerts.push.discordDesc': 'スクリーンショット付きでDiscordサーバーに通知',
                 'alerts.push.telegramDesc': 'スクリーンショット付きでTelegramボットに通知',
                 'alerts.push.slackDesc': 'Slackチャンネルに通知（ファイルパスのみ）',
-                'alerts.push.kakaoDesc': 'アリムトーク通知（Kakao版のみ）',
                 'alerts.note': '複数のアラート方法を同時に有効にできます。',
                 'screenshot.title': 'スクリーンショットキャプチャ',
                 'screenshot.description': '動きが検出されるとスクリーンショットをキャプチャし、プッシュアラートと一緒に送信します。PCから離れていても何がアラートを発生させたか正確に確認できます。',
-                'screenshot.mobile': 'Discord、Telegram、Slack、またはKakaoTalkアプリを通じてスマートフォンやタブレットでアラートを受信。',
+                'screenshot.mobile': 'Discord、Telegram、またはSlackアプリを通じてスマートフォンやタブレットでアラートを受信。',
                 'screenshot.note': 'DiscordとTelegramはキャプチャした画像を直接受信できます。Slackは代わりにスクリーンショットが保存されたファイルパスを受信します。',
                 'screenshot.phone': 'モバイル',
                 'screenshot.tablet': 'タブレット',
@@ -1570,7 +1501,6 @@
                 'cta.title': '今すぐScreenEagleを入手',
                 'cta.subtitle': '軽量で高速な画面モーション検出ユーティリティ',
                 'cta.globalButton': 'グローバル版',
-                'cta.kakaoButton': 'Kakao版'
             },
             zh: {
                 'nav.home': '首页',
@@ -1582,8 +1512,8 @@
                 'hero.description': 'ScreenEagle监控您的屏幕，在检测到动态时发出提醒。非常适合游戏玩家、直播监控和自动化任务。',
                 'hero.getStarted': '开始使用',
                 'hero.learnMore': '了解更多',
-                'versions.title': '选择您的版本',
-                'versions.subtitle': '根据您的通知偏好提供两个版本',
+                'versions.title': '获取 ScreenEagle',
+                'versions.subtitle': '通过 Discord、Telegram、Slack 推送提醒',
                 'versions.global.badge': '全球',
                 'versions.global.title': '全球版',
                 'versions.global.desc': '通过Discord、Telegram、Slack推送通知',
@@ -1591,13 +1521,6 @@
                 'versions.global.feature2': '多平台支持',
                 'versions.global.feature3': '在Gumroad购买',
                 'versions.global.button': '获取全球版',
-                'versions.kakao.badge': '韩国',
-                'versions.kakao.title': 'Kakao版',
-                'versions.kakao.desc': '通过KakaoTalk Alimtalk即时通知',
-                'versions.kakao.feature1': 'Alimtalk即时通知',
-                'versions.kakao.feature2': '无需安装其他应用',
-                'versions.kakao.feature3': '为韩国用户优化',
-                'versions.kakao.button': '获取Kakao版',
                 'modes.title': '3种检测模式',
                 'modes.subtitle': 'ScreenEagle提供3种检测模式满足您的需求',
                 'modes.example': '示例:',
@@ -1627,11 +1550,10 @@
                 'alerts.push.discordDesc': '在Discord服务器接收带截图的提醒',
                 'alerts.push.telegramDesc': '通过Telegram机器人接收带截图的提醒',
                 'alerts.push.slackDesc': '在Slack频道接收提醒（仅文件路径）',
-                'alerts.push.kakaoDesc': '接收Alimtalk通知（仅Kakao版）',
                 'alerts.note': '您可以同时启用一种或多种提醒方式。',
                 'screenshot.title': '截图捕获',
                 'screenshot.description': '检测到动态时捕获截图并随推送提醒一起发送。即使您不在电脑旁，也能准确看到是什么触发了提醒。',
-                'screenshot.mobile': '通过Discord、Telegram、Slack或KakaoTalk应用在智能手机或平板电脑上接收提醒。',
+                'screenshot.mobile': '通过Discord、Telegram或Slack应用在智能手机或平板电脑上接收提醒。',
                 'screenshot.note': 'Discord和Telegram可以直接接收捕获的图像。Slack则接收截图保存的文件路径。',
                 'screenshot.phone': '手机',
                 'screenshot.tablet': '平板',
@@ -1641,7 +1563,6 @@
                 'cta.title': '立即获取ScreenEagle',
                 'cta.subtitle': '轻量快速的屏幕动态检测工具',
                 'cta.globalButton': '全球版',
-                'cta.kakaoButton': 'Kakao版'
             }
         };
 

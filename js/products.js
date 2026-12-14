@@ -62,7 +62,7 @@ window.PRODUCTS = [
     tagline: '화면 움직임 감지 알림 유틸리티',
     description:
       '윈도우 화면에 움직임이 생기면 알려 주는 프로그램입니다. ' +
-      '디스코드·텔레그램·슬랙, 그리고 카카오톡 알림톡으로 알림을 보냅니다.',
+      '디스코드·텔레그램·슬랙으로 알림을 보냅니다.',
     audience: 'Windows · 데스크톱',
     url: 'screeneagle/',
     logo: 'image/product-screeneagle.png',
