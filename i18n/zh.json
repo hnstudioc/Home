@@ -218,7 +218,7 @@
  "portal.contact.h2": "联系 · 合作",
  "portal.contact.p": "应用使用方面的问题，以及合作、协作提案，请发到下面的邮箱。<br>看到后我们会尽快回复。",
  "portal.count": "{n} 个",
- "portal.desc": "HaNull Studio 出品的应用和服务 — 88Phone（电话应用）、Lemon（医院和诊所的考勤与休假管理）、ScreenEagle（屏幕变化提醒）。",
+ "portal.desc": "HaNull Studio 出品的应用和服务 — 88Phone（电话应用）、ClickSlip（小票打印机收银）、Lemon（医院和诊所的考勤与休假管理）、ScreenEagle（屏幕变化提醒）。",
  "portal.foot.contact": "联系 · 合作",
  "portal.go": "打开",
  "portal.h2": "应用 · 服务",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "用相机对准它，会打开安装页面",
  "s.qr.label": "二维码：",
  "s.soon": "即将上线",
- "s.storeUrlPending": "应用上架商店后，地址会显示在这里。"
+ "s.storeUrlPending": "应用上架商店后，地址会显示在这里。",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "用蓝牙小票打印机一次完成点单、结账、小票和取餐号",
+ "portal.prod.clickslip.desc": "只需一部手机或平板和一台 58mm 蓝牙小票打印机：点菜单、点结账，小票和取餐号随即打印。无需注册，没有服务器，没有网络也能用。",
+ "portal.prod.clickslip.audience": "安卓 · 免费开始",
+ "portal.prod.clickslip.status": "已上线"
 }

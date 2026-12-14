@@ -218,7 +218,7 @@
  "portal.contact.h2": "Contacto · Colaboraciones",
  "portal.contact.p": "Para preguntas sobre nuestras aplicaciones o propuestas de colaboración, escriba a la dirección de abajo.<br>Respondemos en cuanto lo leemos.",
  "portal.count": "{n}",
- "portal.desc": "Aplicaciones y servicios de HaNull Studio — 88Phone (aplicación de teléfono), Lemon (control de asistencia y vacaciones para clínicas), ScreenEagle (alertas de cambios en pantalla).",
+ "portal.desc": "Aplicaciones y servicios de HaNull Studio — 88Phone (aplicación de teléfono), ClickSlip (TPV con impresora de recibos), Lemon (control de asistencia y vacaciones para clínicas), ScreenEagle (alertas de cambios en pantalla).",
  "portal.foot.contact": "Contacto · Colaboraciones",
  "portal.go": "Abrir",
  "portal.h2": "Aplicaciones · Servicios",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Apunte con la cámara para abrir la pantalla de instalación",
  "s.qr.label": "Código QR: ",
  "s.soon": "Muy pronto",
- "s.storeUrlPending": "La dirección aparecerá aquí cuando la aplicación esté publicada en la tienda."
+ "s.storeUrlPending": "La dirección aparecerá aquí cuando la aplicación esté publicada en la tienda.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Pedidos, cobro, recibos y números de turno con una impresora de recibos Bluetooth",
+ "portal.prod.clickslip.desc": "Solo necesitas un móvil o tableta y una impresora de recibos Bluetooth de 58 mm: toca el menú, toca Cobrar y salen el recibo y el número de turno. Sin registro, sin servidor y funciona sin internet.",
+ "portal.prod.clickslip.audience": "Android · Empieza gratis",
+ "portal.prod.clickslip.status": "Ya disponible"
 }

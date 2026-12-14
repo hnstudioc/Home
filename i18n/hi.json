@@ -218,7 +218,7 @@
  "portal.contact.h2": "संपर्क · साझेदारी",
  "portal.contact.p": "हमारे ऐप्स के बारे में सवाल या साझेदारी और सहयोग के प्रस्ताव के लिए नीचे दिए पते पर लिखिए।<br>पढ़ते ही हम जवाब देते हैं।",
  "portal.count": "{n}",
- "portal.desc": "HaNull Studio के ऐप और सेवाएँ — 88Phone (फ़ोन ऐप), Lemon (क्लिनिक के लिए उपस्थिति और छुट्टी प्रबंधन), ScreenEagle (स्क्रीन बदलाव अलर्ट)।",
+ "portal.desc": "HaNull Studio के ऐप और सेवाएँ — 88Phone (फ़ोन ऐप), ClickSlip (रसीद प्रिंटर POS), Lemon (क्लिनिक के लिए उपस्थिति और छुट्टी प्रबंधन), ScreenEagle (स्क्रीन बदलाव अलर्ट)।",
  "portal.foot.contact": "संपर्क · साझेदारी",
  "portal.go": "खोलें",
  "portal.h2": "ऐप · सेवाएँ",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "कैमरा इस पर रखिए, इंस्टॉल स्क्रीन खुल जाएगी",
  "s.qr.label": "QR कोड: ",
  "s.soon": "जल्द आ रहा है",
- "s.storeUrlPending": "ऐप स्टोर पर सूचीबद्ध होते ही पता यहाँ दिखेगा।"
+ "s.storeUrlPending": "ऐप स्टोर पर सूचीबद्ध होते ही पता यहाँ दिखेगा।",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "ब्लूटूथ रसीद प्रिंटर से ऑर्डर, भुगतान, रसीद और टोकन एक साथ",
+ "portal.prod.clickslip.desc": "बस एक फ़ोन या टैबलेट और 58mm ब्लूटूथ रसीद प्रिंटर चाहिए: मेनू दबाएँ, भुगतान दबाएँ, और रसीद व टोकन छप जाते हैं। न साइन-अप, न सर्वर, और इंटरनेट के बिना भी चलता है।",
+ "portal.prod.clickslip.audience": "Android · मुफ़्त में शुरू करें",
+ "portal.prod.clickslip.status": "अब उपलब्ध"
 }

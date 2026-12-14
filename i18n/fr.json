@@ -218,7 +218,7 @@
  "portal.contact.h2": "Contact · Partenariats",
  "portal.contact.p": "Pour toute question sur nos applications ou proposition de partenariat et de collaboration, écrivez à l'adresse ci-dessous.<br>Nous répondons dès que nous l'avons lue.",
  "portal.count": "{n}",
- "portal.desc": "Applications et services de HaNull Studio — 88Phone (application téléphone), Lemon (gestion des présences et des congés pour les cliniques), ScreenEagle (alertes de changement d'écran).",
+ "portal.desc": "Applications et services de HaNull Studio — 88Phone (application téléphone), ClickSlip (caisse avec imprimante de tickets), Lemon (gestion des présences et des congés pour les cliniques), ScreenEagle (alertes de changement d'écran).",
  "portal.foot.contact": "Contact · Partenariats",
  "portal.go": "Ouvrir",
  "portal.h2": "Applications · Services",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Visez-le avec l'appareil photo pour ouvrir l'écran d'installation",
  "s.qr.label": "Code QR : ",
  "s.soon": "Bientôt disponible",
- "s.storeUrlPending": "L'adresse apparaîtra ici une fois l'application publiée sur le store."
+ "s.storeUrlPending": "L'adresse apparaîtra ici une fois l'application publiée sur le store.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Commandes, encaissement, tickets et numéros d'appel avec une imprimante de tickets Bluetooth",
+ "portal.prod.clickslip.desc": "Il suffit d'un téléphone ou d'une tablette et d'une imprimante de tickets Bluetooth 58 mm : touchez le menu, touchez Payer, et le ticket et le numéro d'appel s'impriment. Sans inscription, sans serveur, et même sans internet.",
+ "portal.prod.clickslip.audience": "Android · Gratuit pour commencer",
+ "portal.prod.clickslip.status": "Disponible"
 }

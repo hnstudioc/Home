@@ -218,7 +218,7 @@
  "portal.contact.h2": "Contact · Partnerships",
  "portal.contact.p": "For questions about our apps or partnership and collaboration proposals, write to the address below.<br>We reply as soon as we read it.",
  "portal.count": "{n}",
- "portal.desc": "Apps and services by HaNull Studio — 88Phone (phone app), Lemon (attendance and leave management for clinics), ScreenEagle (screen change alerts).",
+ "portal.desc": "Apps and services by HaNull Studio — 88Phone (phone app), ClickSlip (receipt printer POS), Lemon (attendance and leave management for clinics), ScreenEagle (screen change alerts).",
  "portal.foot.contact": "Contact · Partnerships",
  "portal.go": "Open",
  "portal.h2": "Apps · Services",
@@ -341,5 +341,10 @@
  "s.qr.capReleased": "Point your camera at it to open the install screen",
  "s.qr.label": "QR code: ",
  "s.soon": "Coming soon",
- "s.storeUrlPending": "The address will appear here once the app is listed on the store."
+ "s.storeUrlPending": "The address will appear here once the app is listed on the store.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Orders, payment, receipts and queue tickets with a Bluetooth receipt printer",
+ "portal.prod.clickslip.desc": "All you need is a phone or tablet and a 58mm Bluetooth receipt printer: tap the menu, tap Pay, and the receipt and queue ticket print. No sign-up, no server, and it works without internet.",
+ "portal.prod.clickslip.audience": "Android · Free to start",
+ "portal.prod.clickslip.status": "Available now"
 }

@@ -218,7 +218,7 @@
  "portal.contact.h2": "Kontakt · Partnerschaften",
  "portal.contact.p": "Bei Fragen zu unseren Apps oder Vorschlägen für Partnerschaften und Zusammenarbeit schreiben Sie an die Adresse unten.<br>Wir antworten, sobald wir die Nachricht gelesen haben.",
  "portal.count": "{n}",
- "portal.desc": "Apps und Dienste von HaNull Studio — 88Phone (Telefon-App), Lemon (Zeiterfassung und Urlaubsverwaltung für Praxen), ScreenEagle (Benachrichtigung bei Bildschirmänderungen).",
+ "portal.desc": "Apps und Dienste von HaNull Studio — 88Phone (Telefon-App), ClickSlip (Kasse mit Bondrucker), Lemon (Zeiterfassung und Urlaubsverwaltung für Praxen), ScreenEagle (Benachrichtigung bei Bildschirmänderungen).",
  "portal.foot.contact": "Kontakt · Partnerschaften",
  "portal.go": "Öffnen",
  "portal.h2": "Apps · Dienste",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Mit der Kamera scannen, um den Installationsbildschirm zu öffnen",
  "s.qr.label": "QR-Code: ",
  "s.soon": "Demnächst",
- "s.storeUrlPending": "Die Adresse erscheint hier, sobald die App im Store gelistet ist."
+ "s.storeUrlPending": "Die Adresse erscheint hier, sobald die App im Store gelistet ist.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Bestellung, Bezahlung, Belege und Abholnummern mit einem Bluetooth-Bondrucker",
+ "portal.prod.clickslip.desc": "Ein Handy oder Tablet und ein 58-mm-Bluetooth-Bondrucker genügen: Menü antippen, Bezahlen antippen, und Beleg und Abholnummer werden gedruckt. Keine Registrierung, kein Server, funktioniert auch ohne Internet.",
+ "portal.prod.clickslip.audience": "Android · Kostenlos starten",
+ "portal.prod.clickslip.status": "Jetzt verfügbar"
 }

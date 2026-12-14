@@ -218,7 +218,7 @@
  "portal.contact.h2": "Contato · Parcerias",
  "portal.contact.p": "Para dúvidas sobre nossos apps ou propostas de parceria e colaboração, escreva para o endereço abaixo.<br>Respondemos assim que lermos.",
  "portal.count": "{n}",
- "portal.desc": "Apps e serviços da HaNull Studio — 88Phone (app de telefone), Lemon (controle de ponto e férias para clínicas), ScreenEagle (alertas de mudança na tela).",
+ "portal.desc": "Apps e serviços da HaNull Studio — 88Phone (app de telefone), ClickSlip (PDV com impressora de recibos), Lemon (controle de ponto e férias para clínicas), ScreenEagle (alertas de mudança na tela).",
  "portal.foot.contact": "Contato · Parcerias",
  "portal.go": "Abrir",
  "portal.h2": "Apps · Serviços",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Aponte a câmera para abrir a tela de instalação",
  "s.qr.label": "Código QR: ",
  "s.soon": "Em breve",
- "s.storeUrlPending": "O endereço aparecerá aqui quando o app estiver publicado na loja."
+ "s.storeUrlPending": "O endereço aparecerá aqui quando o app estiver publicado na loja.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Pedidos, pagamento, recibos e senhas com uma impressora de recibos Bluetooth",
+ "portal.prod.clickslip.desc": "Basta um celular ou tablet e uma impressora de recibos Bluetooth de 58 mm: toque no cardápio, toque em Pagar e saem o recibo e a senha. Sem cadastro, sem servidor e funciona sem internet.",
+ "portal.prod.clickslip.audience": "Android · Comece grátis",
+ "portal.prod.clickslip.status": "Já disponível"
 }

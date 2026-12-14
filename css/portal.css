@@ -317,6 +317,36 @@ a { color: inherit; }
   .lp-sub br, .lp-custom p br { display: none; }
 }
 
+/* ============ 딸깍포스 소개 (clickslip/) ============
+   레몬과 같은 .lp-* 틀에 딸깍포스 앱 색(파랑 #1F6FEB)만 바꿔 씁니다. */
+.lp.cs { --lemon: #1F6FEB; --lemon-navy: #123F8C; }
+.cs .lp-hero { background: radial-gradient(ellipse at 50% -10%, #DCE9FF 0%, rgba(220,233,255,0) 62%), var(--bg); }
+.cs .lp-hero h1 { margin-bottom: 0; }
+.lp-en { margin: 0 0 12px; font-weight: 700; color: var(--ink-2); letter-spacing: .02em; }
+.cs .lp-cta:hover, .cs .lp-cta:focus-visible { background: #0D3170; }
+.cs .lp-custom h2 { color: #BFD7FF; }
+.cs-badge { display: inline-block; line-height: 0; border-radius: 8px; }
+.cs-badge img { height: 84px; width: auto; display: block; margin: 0 auto; }
+.cs-note { margin: 10px 0 0; font-size: .9rem; color: var(--ink-2); }
+.cs-shots {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+  margin: 0 auto 30px; max-width: 760px;
+}
+.cs-shots figure { margin: 0; text-align: center; }
+.cs-shots img {
+  width: 100%; height: auto; border-radius: 18px;
+  border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(18,63,140,.10);
+}
+.cs-shots figcaption { margin-top: 8px; font-size: .9rem; color: var(--ink-2); }
+.cs-legal { display: block; padding-top: 0; font-size: .8rem; color: var(--ink-2); }
+.cs-legal p { margin: 0 0 4px; }
+@media (max-width: 720px) {
+  .cs-shots { grid-template-columns: repeat(3, 70%); overflow-x: auto; scroll-snap-type: x mandatory;
+              margin-left: -16px; margin-right: -16px; padding: 0 16px 6px; }
+  .cs-shots figure { scroll-snap-align: center; }
+  .cs-badge img { height: 72px; }
+}
+
 /* ============ 404 ============ */
 .notfound { text-align: center; padding: 96px 0 72px; }
 .notfound .code {

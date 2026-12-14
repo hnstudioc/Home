@@ -218,7 +218,7 @@
  "portal.contact.h2": "Contatti · Collaborazioni",
  "portal.contact.p": "Per domande sulle nostre app o proposte di collaborazione, scriva all'indirizzo qui sotto.<br>Rispondiamo non appena leggiamo il messaggio.",
  "portal.count": "{n}",
- "portal.desc": "App e servizi di HaNull Studio — 88Phone (app telefono), Lemon (gestione presenze e ferie per cliniche), ScreenEagle (avvisi sui cambiamenti dello schermo).",
+ "portal.desc": "App e servizi di HaNull Studio — 88Phone (app telefono), ClickSlip (cassa con stampante per scontrini), Lemon (gestione presenze e ferie per cliniche), ScreenEagle (avvisi sui cambiamenti dello schermo).",
  "portal.foot.contact": "Contatti · Collaborazioni",
  "portal.go": "Apri",
  "portal.h2": "App · Servizi",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Inquadri il codice con la fotocamera per aprire la schermata di installazione",
  "s.qr.label": "Codice QR: ",
  "s.soon": "In arrivo",
- "s.storeUrlPending": "L'indirizzo comparirà qui una volta che l'app sarà pubblicata sullo store."
+ "s.storeUrlPending": "L'indirizzo comparirà qui una volta che l'app sarà pubblicata sullo store.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Ordini, pagamenti, scontrini e numeri d'attesa con una stampante Bluetooth",
+ "portal.prod.clickslip.desc": "Bastano un telefono o un tablet e una stampante per scontrini Bluetooth da 58 mm: tocca il menu, tocca Paga e escono lo scontrino e il numero d'attesa. Nessuna registrazione, nessun server, funziona anche senza internet.",
+ "portal.prod.clickslip.audience": "Android · Inizia gratis",
+ "portal.prod.clickslip.status": "Disponibile"
 }

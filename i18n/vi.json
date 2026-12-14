@@ -218,7 +218,7 @@
  "portal.contact.h2": "Liên hệ · Hợp tác",
  "portal.contact.p": "Thắc mắc về ứng dụng, đề xuất hợp tác hay cộng tác, hãy gửi đến địa chỉ bên dưới.<br>Chúng tôi trả lời ngay khi đọc được.",
  "portal.count": "{n}",
- "portal.desc": "Ứng dụng và dịch vụ của HaNull Studio — 88Phone (ứng dụng gọi điện), Lemon (chấm công và quản lý nghỉ phép cho phòng khám), ScreenEagle (cảnh báo thay đổi màn hình).",
+ "portal.desc": "Ứng dụng và dịch vụ của HaNull Studio — 88Phone (ứng dụng gọi điện), ClickSlip (máy bán hàng với máy in hóa đơn), Lemon (chấm công và quản lý nghỉ phép cho phòng khám), ScreenEagle (cảnh báo thay đổi màn hình).",
  "portal.foot.contact": "Liên hệ · Hợp tác",
  "portal.go": "Mở",
  "portal.h2": "Ứng dụng · Dịch vụ",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Hướng camera vào đây để mở màn hình cài đặt",
  "s.qr.label": "Mã QR: ",
  "s.soon": "Sắp ra mắt",
- "s.storeUrlPending": "Địa chỉ sẽ hiện ở đây khi ứng dụng đã lên cửa hàng."
+ "s.storeUrlPending": "Địa chỉ sẽ hiện ở đây khi ứng dụng đã lên cửa hàng.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Gọi món, thanh toán, hóa đơn và số thứ tự với máy in hóa đơn Bluetooth",
+ "portal.prod.clickslip.desc": "Chỉ cần điện thoại hoặc máy tính bảng và máy in hóa đơn Bluetooth 58mm: chạm thực đơn, chạm Thanh toán là hóa đơn và số thứ tự được in ra. Không cần đăng ký, không có máy chủ, không có internet vẫn dùng được.",
+ "portal.prod.clickslip.audience": "Android · Bắt đầu miễn phí",
+ "portal.prod.clickslip.status": "Đã ra mắt"
 }

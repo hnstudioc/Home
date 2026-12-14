@@ -218,7 +218,7 @@
  "portal.contact.h2": "Kontak · Kemitraan",
  "portal.contact.p": "Untuk pertanyaan tentang aplikasi kami atau tawaran kemitraan dan kerja sama, tulis ke alamat di bawah ini.<br>Kami membalas begitu membacanya.",
  "portal.count": "{n}",
- "portal.desc": "Aplikasi dan layanan dari HaNull Studio — 88Phone (aplikasi telepon), Lemon (sistem absensi dan cuti untuk klinik), ScreenEagle (notifikasi perubahan layar).",
+ "portal.desc": "Aplikasi dan layanan dari HaNull Studio — 88Phone (aplikasi telepon), ClickSlip (kasir dengan printer struk), Lemon (sistem absensi dan cuti untuk klinik), ScreenEagle (notifikasi perubahan layar).",
  "portal.foot.contact": "Kontak · Kemitraan",
  "portal.go": "Buka",
  "portal.h2": "Aplikasi · Layanan",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "Arahkan kamera ke sini untuk membuka layar pemasangan",
  "s.qr.label": "Kode QR: ",
  "s.soon": "Segera hadir",
- "s.storeUrlPending": "Alamatnya akan muncul di sini setelah aplikasi terdaftar di toko."
+ "s.storeUrlPending": "Alamatnya akan muncul di sini setelah aplikasi terdaftar di toko.",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Pesanan, pembayaran, struk, dan nomor antrean dengan printer struk Bluetooth",
+ "portal.prod.clickslip.desc": "Cukup ponsel atau tablet dan printer struk Bluetooth 58 mm: ketuk menu, ketuk Bayar, lalu struk dan nomor antrean tercetak. Tanpa daftar akun, tanpa server, dan tetap jalan tanpa internet.",
+ "portal.prod.clickslip.audience": "Android · Mulai gratis",
+ "portal.prod.clickslip.status": "Sudah tersedia"
 }

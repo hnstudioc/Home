@@ -218,7 +218,7 @@
  "portal.contact.h2": "お問い合わせ · 提携",
  "portal.contact.p": "アプリのご利用に関するお問い合わせ、提携・協業のご提案は下のメールアドレスへお送りください。<br> 確認しだいご返信します。",
  "portal.count": "{n}件",
- "portal.desc": "HaNull Studio が作るアプリとサービス — 88Phone（電話アプリ）、レモン（病院・クリニック向け勤怠・休暇管理）、ScreenEagle（画面変化の検知通知）。",
+ "portal.desc": "HaNull Studio が作るアプリとサービス — 88Phone（電話アプリ）、ClickSlip（レシートプリンターPOS）、レモン（病院・クリニック向け勤怠・休暇管理）、ScreenEagle（画面変化の検知通知）。",
  "portal.foot.contact": "お問い合わせ・提携",
  "portal.go": "開く",
  "portal.h2": "アプリ · サービス",
@@ -313,5 +313,10 @@
  "s.qr.capReleased": "カメラをかざすと、インストール画面が開きます",
  "s.qr.label": "QR コード: ",
  "s.soon": "まもなく公開",
- "s.storeUrlPending": "ストアへの登録が終わると、ここにアドレスが表示されます。"
+ "s.storeUrlPending": "ストアへの登録が終わると、ここにアドレスが表示されます。",
+ "portal.prod.clickslip.name": "ClickSlip",
+ "portal.prod.clickslip.tagline": "Bluetoothレシートプリンターで注文・会計・レシート・整理券をまとめて",
+ "portal.prod.clickslip.desc": "スマホかタブレットと58mmのBluetoothレシートプリンターがあれば、メニューを押して会計した瞬間にレシートと整理券が出てきます。会員登録もサーバーもなく、インターネットがなくても使えます。",
+ "portal.prod.clickslip.audience": "Android · 無料で始める",
+ "portal.prod.clickslip.status": "公開中"
 }

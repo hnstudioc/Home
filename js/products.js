@@ -29,6 +29,20 @@ window.PRODUCTS = [
 
 
   {
+    id: 'clickslip',
+    name: '딸깍포스',
+    tagline: '블루투스 영수증 프린터로 주문·결제·영수증·대기표를 한 번에',
+    description:
+      '휴대폰이나 태블릿과 58mm 블루투스 영수증 프린터만 있으면 메뉴를 누르고 결제하는 순간 ' +
+      '영수증과 대기표가 나옵니다. 회원가입도 서버도 없이, 인터넷이 없어도 됩니다.',
+    audience: '안드로이드 · 무료로 시작',
+    url: 'clickslip/',
+    logo: 'clickslip/image/icon.png',
+    accent: '#1F6FEB',
+    status: { label: '서비스 중', tone: 'live' }
+  },
+
+  {
     id: 'lemon',
     name: '레몬',
     tagline: '병의원을 위한 근태·휴가 관리 시스템',
