@@ -980,6 +980,39 @@
             .mobile-menu-btn {
                 display: block;
             }
+
+            /* 휴대폰 가로 넘침 방지 (2026-12-21) */
+            .nav-container {
+                padding: 0.75rem 1rem;
+                gap: 0.75rem;
+            }
+
+            .nav-right {
+                gap: 0.75rem;
+            }
+
+            .logo {
+                font-size: 1.2rem;
+                gap: 0.5rem;
+                min-width: 0;
+            }
+
+            .logo img {
+                height: 32px;
+            }
+
+            .screenshot-content {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .screenshot-visual {
+                flex-wrap: wrap;
+                gap: 0.75rem;
+            }
+
+            .device-mockup {
+                padding: 1rem;
+            }
         }
     </style>
 </head>
