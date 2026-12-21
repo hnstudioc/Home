@@ -1013,6 +1013,46 @@
             .device-mockup {
                 padding: 1rem;
             }
+
+            /* 휴대폰 메뉴: ☰ 를 누르면 머리말 아래로 펼침 (2026-12-21) */
+            .mobile-menu-btn {
+                min-width: 44px;
+                min-height: 44px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 8px;
+            }
+
+            .mobile-menu-btn:focus-visible {
+                outline: 2px solid var(--primary);
+                outline-offset: 2px;
+            }
+
+            .nav-links.open {
+                display: flex;
+                flex-direction: column;
+                gap: 0;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                padding: 0.5rem 1rem 0.75rem;
+                background: var(--white);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            }
+
+            .nav-links.open li + li {
+                border-top: 1px solid rgba(0, 0, 0, 0.06);
+            }
+
+            .nav-links.open a {
+                display: flex;
+                align-items: center;
+                min-height: 48px;
+                padding: 0 0.5rem;
+            }
         }
     </style>
 </head>
@@ -1025,7 +1065,7 @@
                 <span>HaNull Studio</span>
             </a>
             <div class="nav-right">
-                <ul class="nav-links">
+                <ul class="nav-links" id="nav-menu">
                     <li><a href="#home" data-i18n="nav.home">Home</a></li>
                     <li><a href="#versions" data-i18n="nav.versions">Versions</a></li>
                     <li><a href="#modes" data-i18n="nav.modes">Modes</a></li>
@@ -1046,8 +1086,8 @@
                         <div class="lang-option" data-lang="zh">中文</div>
                     </div>
                 </div>
-                <button class="mobile-menu-btn">
-                    <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+                <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
                 </button>
             </div>
         </div>
@@ -1350,6 +1390,7 @@
                 'nav.modes': 'Modes',
                 'nav.alerts': 'Alerts',
                 'nav.download': 'Download',
+                'nav.menu': 'Menu',
                 'hero.tagline': 'Screen Motion Detection Utility for Windows',
                 'hero.description': 'ScreenEagle monitors your screen and alerts you when motion is detected. Perfect for gamers, stream monitors, and automation tasks.',
                 'hero.getStarted': 'Get Started',
@@ -1412,6 +1453,7 @@
                 'nav.modes': '모드',
                 'nav.alerts': '알림',
                 'nav.download': '다운로드',
+                'nav.menu': '메뉴',
                 'hero.tagline': 'Windows용 화면 움직임 감지 유틸리티',
                 'hero.description': 'ScreenEagle은 화면을 모니터링하고 움직임이 감지되면 알려줍니다. 게이머, 스트림 모니터링, 자동화 작업에 최적화되어 있습니다.',
                 'hero.getStarted': '시작하기',
@@ -1474,6 +1516,7 @@
                 'nav.modes': 'モード',
                 'nav.alerts': 'アラート',
                 'nav.download': 'ダウンロード',
+                'nav.menu': 'メニュー',
                 'hero.tagline': 'Windows用画面モーション検出ユーティリティ',
                 'hero.description': 'ScreenEagleは画面を監視し、動きが検出されると通知します。ゲーマー、ストリーム監視、自動化タスクに最適です。',
                 'hero.getStarted': '始める',
@@ -1536,6 +1579,7 @@
                 'nav.modes': '模式',
                 'nav.alerts': '提醒',
                 'nav.download': '下载',
+                'nav.menu': '菜单',
                 'hero.tagline': 'Windows屏幕动态检测工具',
                 'hero.description': 'ScreenEagle监控您的屏幕，在检测到动态时发出提醒。非常适合游戏玩家、直播监控和自动化任务。',
                 'hero.getStarted': '开始使用',
@@ -1639,6 +1683,11 @@
                 }
             });
 
+            // Menu button label (screen readers)
+            if (translations[lang] && translations[lang]['nav.menu']) {
+                document.querySelector('.mobile-menu-btn').setAttribute('aria-label', translations[lang]['nav.menu']);
+            }
+
             // Update HTML lang attribute
             document.documentElement.lang = lang;
 
@@ -1655,6 +1704,45 @@
             if (savedLang && translations[savedLang]) {
                 setLanguage(savedLang);
             }
+        });
+
+        // Mobile menu (☰): open/close the nav links below the header
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        const MENU_ICON = 'M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z';
+        const CLOSE_ICON = 'M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z';
+
+        function setMenu(open) {
+            navMenu.classList.toggle('open', open);
+            menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            menuBtn.querySelector('path').setAttribute('d', open ? CLOSE_ICON : MENU_ICON);
+        }
+
+        menuBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            document.getElementById('lang-dropdown').classList.remove('show');
+            setMenu(!navMenu.classList.contains('open'));
+        });
+
+        navMenu.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => setMenu(false));
+        });
+
+        document.addEventListener('click', function(e) {
+            if (navMenu.classList.contains('open') && !e.target.closest('#nav-menu')) {
+                setMenu(false);
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+                setMenu(false);
+                menuBtn.focus();
+            }
+        });
+
+        window.matchMedia('(min-width: 769px)').addEventListener('change', function(mq) {
+            if (mq.matches) setMenu(false);
         });
 
         // Navigation scroll effect
